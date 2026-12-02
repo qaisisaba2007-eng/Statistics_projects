@@ -35,7 +35,10 @@ $$\min_{\beta_0, \beta_1} \sum_{i=1}^{n} (y_i - \hat{\beta}_0 - \hat{\beta}_1 x_
 
 ### Tools & Libraries Used
 * **Python 3**, **NumPy**, **Scikit-learn**, **Matplotlib**
-* # Principal Component Analysis (PCA) for Dimensionality Reduction
+
+---
+
+## 3. Principal Component Analysis (PCA) for Dimensionality Reduction
 
 ## Overview
 This project demonstrates the mathematical foundation and computational implementation of **Principal Component Analysis (PCA)** in **R**. By bridging linear algebra concepts (covariance matrices and eigen-decomposition) with statistical programming, this project reduces a 4-dimensional dataset (`iris`) into a 2-dimensional subspace while preserving **95.81%** of the total variance.
