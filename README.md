@@ -35,3 +35,22 @@ $$\min_{\beta_0, \beta_1} \sum_{i=1}^{n} (y_i - \hat{\beta}_0 - \hat{\beta}_1 x_
 
 ### Tools & Libraries Used
 * **Python 3**, **NumPy**, **Scikit-learn**, **Matplotlib**
+* # Principal Component Analysis (PCA) for Dimensionality Reduction
+
+## Overview
+This project demonstrates the mathematical foundation and computational implementation of **Principal Component Analysis (PCA)** in **R**. By bridging linear algebra concepts (covariance matrices and eigen-decomposition) with statistical programming, this project reduces a 4-dimensional dataset (`iris`) into a 2-dimensional subspace while preserving **95.81%** of the total variance.
+
+## Mathematical Methodology
+1. **Data Standardization:** Each feature $X_j$ is centered and scaled to have zero mean and unit variance:
+   $$Z_j = \frac{X_j - \mu_j}{\sigma_j}$$
+2. **Covariance Matrix & Eigen-Decomposition:** Computed the $4 \times 4$ sample covariance matrix $\Sigma$ and extracted its eigenvalues ($\lambda_1, \dots, \lambda_4$) and eigenvectors to determine the directions of maximum variance.
+3. **Dimensionality Reduction:** Projected the standardized data onto the first two principal components ($\text{PC}_1$ and $\text{PC}_2$), which capture **72.96%** and **22.85%** of the variance respectively.
+
+## Tools & Packages Used
+* **Language:** R
+* **Packages:** `stats` (for `prcomp` and `eigen`), `dplyr`, and `ggplot2` (for visualization)
+
+## Results & Visualization
+The 2D projection clearly separates the clusters in the reduced feature space, demonstrating how high-dimensional data can be simplified without significant information loss.
+
+
