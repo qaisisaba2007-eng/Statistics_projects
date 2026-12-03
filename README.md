@@ -21,24 +21,7 @@ $$\bar{X}_n = \frac{1}{n} \sum_{i=1}^{n} X_i \xrightarrow{\text{a.s.}} 3.5 \quad
 
 ---
 
-## 2. Statistical Modeling: Simple Linear Regression
-
-### Overview
-This project implements an **Ordinary Least Squares (OLS) Linear Regression** model to predict student exam scores based on study hours, bridging theoretical statistical estimation with practical machine learning.
-
-### Mathematical Formulation
-We model the relationship between study hours ($X$) and exam score ($Y$) as:
-$$Y = \beta_0 + \beta_1 X + \epsilon$$
-
-Parameters are estimated by minimizing the Residual Sum of Squares (RSS):
-$$\min_{\beta_0, \beta_1} \sum_{i=1}^{n} (y_i - \hat{\beta}_0 - \hat{\beta}_1 x_i)^2$$
-
-### Tools & Libraries Used
-* **Python 3**, **NumPy**, **Scikit-learn**, **Matplotlib**
-
----
-
-## 3. Principal Component Analysis (PCA) for Dimensionality Reduction
+## 2. Principal Component Analysis (PCA) for Dimensionality Reduction
 
 ## Overview
 This project demonstrates the mathematical foundation and computational implementation of **Principal Component Analysis (PCA)** in **R**. By bridging linear algebra concepts (covariance matrices and eigen-decomposition) with statistical programming, this project reduces a 4-dimensional dataset (`iris`) into a 2-dimensional subspace while preserving **95.81%** of the total variance.
@@ -56,4 +39,9 @@ This project demonstrates the mathematical foundation and computational implemen
 ## Results & Visualization
 The 2D projection clearly separates the clusters in the reduced feature space, demonstrating how high-dimensional data can be simplified without significant information loss.
 
+---
 
+## 3. Clinical Risk Prediction using Logistic Regression (`Logistic_Regression_Medical.ipynb`)
+* **Objective:** Build a binary classification model to predict diabetes risk based on clinical diagnostic measurements and identify statistically significant predictors.
+* **Methodology:** Implemented a Generalized Linear Model (`glm` with binomial family) in **R** using the Pima Indians Diabetes dataset, evaluated via train-test split, confusion matrix, and classification accuracy.
+* **Key Skills:** Generalized Linear Models (GLM), Hypothesis Testing ($p$-values), Predictive Modeling, Data Visualization.
